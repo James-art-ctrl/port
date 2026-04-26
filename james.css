@@ -1,0 +1,90 @@
+/* General Styles */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background: #f2f2f2;
+  color: #333;
+}
+
+header.main-header {
+  background-color: #0077b6;
+  color: white;
+  padding: 2em;
+  text-align: center;
+}
+
+.navbar {
+  background-color: #003049;
+  padding: 1em;
+  text-align: center;
+}
+
+.navbar a {
+  color: white;
+  margin: 0 1em;
+  text-decoration: none;
+}
+
+.navbar a.active {
+  text-decoration: underline;
+}
+
+.intro {
+  max-width: 800px;
+  margin: 2em auto;
+  background: white;
+  padding: 2em;
+  border-radius: 8px;
+  text-align: center;
+}
+
+#readMoreBtn {
+  background-color: #0077b6;
+  color: white;
+  padding: 0.6em 1.2em;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 1em;
+}
+
+#readMoreBtn:hover {
+  background-color: #023e8a;
+}
+
+.hidden {
+  display: none;
+  margin-top: 1em;
+}
+
+/* Features */
+.features {
+  max-width: 1000px;
+  margin: 2em auto;
+  padding: 2em;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 8px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5em;
+  margin-top: 1em;
+}
+
+.feature-box {
+  background-color: #e0f7fa;
+  padding: 1.5em;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1em;
+  background-color: #003049;
+  color: white;
+}

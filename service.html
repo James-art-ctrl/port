@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hotel Services</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Welcome to Oceanview Hotel</h1>
+    <p>Explore our exclusive services</p>
+  </header>
+
+  <section class="services">
+    
+    <div class="service" onclick="showDetails('roomService')">
+      <a href="Room.html"><h3>🛎️ Room Service</h3></a>
+    </div>
+   
+    <div class="service" onclick="showDetails('spa')">
+      <a href=""><h3>💆 Spa & Wellness</h3></a>
+    </div>
+    <div class="service" onclick="showDetails('gym')">
+      <a href="Gym.html"><h3>🏋️ Gym</h3></a>
+    </div>
+    <div class="service" onclick="showDetails('restaurant')">
+      <a href=""><h3>🍽️ Restaurant</h3></a>
+    </div>
+  </section>
+
+  <section id="serviceDetails" class="details">
+    <p>Select a service to see more information.</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Oceanview Hotel</p>
+  </footer>
+
+  <script src="jamo.js"></script>
+</body>
+</html>

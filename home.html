@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GrandView Hotel</title>
+  <link rel="stylesheet" href="home.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">OceanView Hotel</div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Rooms</a></li>
+        <li><a href="#">Dining</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <h1>Welcome to OceanView Hotel</h1>
+      <p>Luxury Stay with Ocean Views</p>
+      <button id="contactBtn">Book Now</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="rooms">
+      <h2>Our Rooms</h2>
+      <div class="room-cards">
+        <div class="room">
+          <img src="https://via.placeholder.com/300x200" alt="Room 1">
+          <h3>Deluxe Room</h3>
+          <p>Comfortable room with sea view.</p>
+        </div>
+        <div class="room">
+          <img src="https://via.placeholder.com/300x200" alt="Room 2">
+          <h3>Executive Suite</h3>
+          <p>Luxury suite with private balcony.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="contactModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <h2>Contact Us</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="home.js"></script>
+</body>
+</html>
